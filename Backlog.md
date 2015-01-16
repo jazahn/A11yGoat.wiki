@@ -1,6 +1,3 @@
-## What is done?
-
-
 ## Phase 1 (*in progress*)
 - [x] form input elements
 - [ ] non text elements
