@@ -1,4 +1,4 @@
-## Version 1 (*in progress*)
+## In Progress
 - [x] form input elements
 - [ ] non text elements
 - [ ] captions
