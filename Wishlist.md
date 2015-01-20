@@ -1,7 +1,7 @@
 ## In Progress
 - [x] form input elements
 - [x] non text elements
-- [ ] captions
+- [x] captions
 - [ ] meaning with color
 - [ ] semantic elements
 - [ ] dom order
