@@ -1,6 +1,6 @@
 ## In Progress
 - [x] form input elements
-- [ ] non text elements
+- [x] non text elements
 - [ ] captions
 - [ ] meaning with color
 - [ ] semantic elements
