@@ -3,13 +3,12 @@
 - [x] non text elements
 - [x] captions
 - [ ] meaning with color
-- [ ] semantic elements
 - [ ] dom order
-- [ ] scope
-- [ ] focus required for all events
-- [ ] skip repetitive links (skip navigation)
-- [ ] timing adjustable (a quiz?)
 - [ ] keyboard navigation (tabindex)
+- [ ] skip repetitive links (skip navigation)
+- [ ] semantic elements
+- [ ] focus required for all events
+- [ ] timing adjustable (a quiz?)
 
 ## Future
 - [ ] All WCAG topics covered
