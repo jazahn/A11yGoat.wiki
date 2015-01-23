@@ -15,3 +15,4 @@
 - [ ] All WCAG topics covered
 - [ ] Ranking system for determining what is more important
 - [ ] jsfiddle embedding?
+- [ ] self assessment - (unit quiz / module quiz)
