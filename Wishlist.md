@@ -2,7 +2,7 @@
 - [x] form input elements
 - [x] non text elements
 - [x] captions
-- [ ] meaning with color
+- [x] meaning with color
 - [ ] dom order
 - [ ] keyboard navigation (tabindex)
 - [ ] skip repetitive links (skip navigation)
