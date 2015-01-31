@@ -4,8 +4,8 @@
 - [x] captions
 - [x] meaning with color
 - [ ] dom order
-- [ ] keyboard navigation (tabindex)
-- [ ] skip repetitive links (skip navigation)
+- [x] keyboard navigation (tabindex)
+- [x] skip repetitive links (skip navigation)
 - [ ] semantic elements
 - [ ] focus required for all events
 - [ ] timing adjustable (a quiz?)
