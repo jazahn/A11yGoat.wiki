@@ -6,12 +6,12 @@
 - [ ] dom order
 - [x] keyboard navigation (tabindex)
 - [x] skip repetitive links (skip navigation)
-- [ ] semantic elements
+- [x] semantic elements
 - [ ] focus required for all events
-- [ ] timing adjustable (a quiz?)
 
 ## Future
 - [ ] All WCAG topics covered
 - [ ] Ranking system for determining what is more important
 - [ ] jsfiddle embedding?
 - [ ] self assessment - (unit quiz / module quiz)
+- [ ] timing adjustable (a quiz?)
