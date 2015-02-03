@@ -7,7 +7,6 @@
 - [x] keyboard navigation (tabindex)
 - [x] skip repetitive links (skip navigation)
 - [x] semantic elements
-- [ ] focus required for all events
 
 ## Future
 - [ ] All WCAG topics covered
